@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bo Kyoung Jung | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a href="#home" class="brand">Bo Kyoung Jung</a>
+      <nav class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#resume">Resume</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ────────────────────── HERO ────────────────────── -->
+    <section id="home" class="hero">
+      <div class="container hero-content">
+        <p class="hero-eyebrow">Hello, I'm</p>
+        <h1>Bo-Kyoung Jung<span class="hero-dot">.</span></h1>
+        <p class="hero-role">보안과 기술을 실행 가능한 구조로 정리하는 인재</p>
+        <p class="hero-description">
+          웹 취약점 분석, 클라우드 기반 구현, 기술 문서화 경험을 바탕으로<br />
+          복잡한 기술을 이해 가능한 구조와 결과물로 연결합니다.
+        </p>
+        <div class="hero-actions">
+          <a href="assets/pdf/resume.pdf" target="_blank" class="hero-btn-primary">Resume 보기</a>
+          <a href="#about" class="hero-btn-secondary">Projects 보기</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ────────────────────── ABOUT ───────────────────── -->
+    <section id="about" class="section about-section">
+      <div class="container">
+        <div class="section-head">
+          <h2>About Me</h2>
+          <div class="section-line"></div>
+        </div>
+
+        <!-- About Me 슬라이더 -->
+        <div class="about-top">
+          <div class="about-img-col">
+            <div class="about-photo-wrap">
+              <img id="about-img" src="" alt="" class="about-photo" />
+            </div>
+            <div class="about-slide-nav">
+              <button class="slide-arrow" id="slide-prev" aria-label="이전">&#8249;</button>
+              <div class="slide-dots" id="slide-dots"></div>
+              <button class="slide-arrow" id="slide-next" aria-label="다음">&#8250;</button>
+            </div>
+          </div>
+          <div class="about-intro">
+            <p class="about-keywords">Security Analysis · Technical Documentation · Service Planning</p>
+            <p class="about-greeting">안녕하세요.</p>
+            <p class="about-lead">저는 보안과 기술을 구조화해 전달 가능한 형태로 만드는 사람, <strong class="name-highlight">정보경</strong>입니다.</p>
+            <p>복잡한 요구사항과 기술 이슈를 빠르게 정리하고,<br />이를 이해하기 쉬운 문서와 실행 가능한 결과물로 연결하는 데 강점이 있습니다.</p>
+            <p>보안 분석, 클라우드 프로젝트, 서비스 기획 경험을 바탕으로<br />기술과 사용자 사이의 간격을 줄이는 일을 지향합니다.</p>
+          </div>
+        </div>
+
+        <!-- 탭 영역 -->
+        <div class="about-grid">
+          <aside class="about-tabs">
+            <button class="tab-button active" type="button" data-tab="experience">Experience</button>
+            <button class="tab-button" type="button" data-tab="education">Education</button>
+            <button class="tab-button" type="button" data-tab="projects">Projects</button>
+            <button class="tab-button" type="button" data-tab="activities">Activities</button>
+            <button class="tab-button" type="button" data-tab="certifications">Certifications</button>
+          </aside>
+
+          <div class="about-panel">
+
+            <!-- ── Experience ────────────────────────────────── -->
+            <div class="tab-panel active" data-panel="experience">
+              <div class="panel-header"><h3>Experience</h3></div>
+
+              <div class="timeline">
+
+                <div class="timeline-item anim">
+                  <div class="tl-marker"></div>
+                  <div class="tl-body">
+                    <div class="tl-head">
+                      <div class="tl-info">
+                        <span class="entry-role">Security Solution Planning Intern</span>
+                        <strong class="entry-org">SK쉴더스</strong>
+                      </div>
+                      <span class="entry-period">2026.01 ~ Present</span>
+                    </div>
+                    <ul class="entry-bullets">
+                      <li>고객 요구사항을 분석해 보안 솔루션 및 제품 구성 방향을 설계</li>
+                      <li>제안서와 기술자료 작성을 지원하며 제안 문서의 구조화와 전달력 강화</li>
+                      <li>사업 리스크와 제약조건을 검토해 실현 가능한 제안 방향 도출 지원</li>
+                      <li>유관 부서와 협업하며 프로젝트 제안 수행 프로세스를 경험</li>
+                    </ul>
+                    <div class="entry-tags">
+                      <span class="tag">Security Solution</span>
+                      <span class="tag">Proposal Support</span>
+                      <span class="tag">Requirement Analysis</span>
+                      <span class="tag">Risk Analysis</span>
+                      <span class="tag">Cross-functional Collaboration</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="timeline-item anim anim-d1">
+                  <div class="tl-marker"></div>
+                  <div class="tl-body">
+                    <div class="tl-head">
+                      <div class="tl-info">
+                        <span class="entry-role">Business Planning Intern</span>
+                        <strong class="entry-org">센스톤</strong>
+                      </div>
+                      <span class="entry-period">2025.04 ~ 2025.06</span>
+                    </div>
+                    <ul class="entry-bullets">
+                      <li>시장 및 경쟁사 리서치를 기반으로 제품·경쟁 포지셔닝 자료 작성</li>
+                      <li>고객 커뮤니케이션용 국문·영문 기술 소개서를 작성해 대외 전달 자료 정비</li>
+                      <li>회사소개서 리뉴얼 작업에 참여해 메시지 구조와 표현을 개선</li>
+                      <li>OTAC 인증 및 도입 프로세스를 문서화하며 기술·사업 내용을 체계적으로 정리</li>
+                    </ul>
+                    <div class="entry-tags">
+                      <span class="tag">Business Planning</span>
+                      <span class="tag">Market Research</span>
+                      <span class="tag">Product Positioning</span>
+                      <span class="tag">Technical Writing</span>
+                      <span class="tag">OTAC Documentation</span>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+
+            <!-- ── Education ──────────────────────────────────── -->
+            <div class="tab-panel" data-panel="education">
+              <div class="panel-header"><h3>Education</h3></div>
+
+              <div class="entry-card">
+                <div class="entry-header">
+                  <div class="entry-left">
+                    <span class="entry-role">IT지능정보공학과 학사</span>
+                    <strong class="entry-org">전북대학교</strong>
+                  </div>
+                  <span class="entry-period">2022.03 ~ 2026.08</span>
+                </div>
+                <ul class="entry-bullets">
+                  <li>GPA 3.55 / 4.5 &nbsp;·&nbsp; 전공 GPA 3.57 / 4.5</li>
+                  <li>주요 분야: 컴퓨터·통신, 소프트웨어, 정보보안</li>
+                </ul>
+                <div class="entry-tags">
+                  <span class="tag">Computer Engineering</span>
+                  <span class="tag">Software</span>
+                  <span class="tag">Security</span>
+                  <span class="tag">AI</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- ── Projects ───────────────────────────────────── -->
+            <div class="tab-panel" data-panel="projects">
+              <div class="panel-header"><h3>Projects</h3></div>
+
+              <div class="proj-grid">
+                <div class="proj-card anim" data-project="0">
+                  <span class="proj-category">Data Visualization / Digital Twin</span>
+                  <h4 class="proj-title">디지털 트윈 기반 강남역 실시간 관제 대시보드</h4>
+                  <p class="proj-period">2025.09 ~ 2025.12</p>
+                  <p class="proj-summary">실시간 교통·유동인구 데이터를 시각화한 관제형 대시보드 프로젝트</p>
+                  <div class="entry-tags">
+                    <span class="tag">React</span>
+                    <span class="tag">Google Maps</span>
+                    <span class="tag">Chart.js</span>
+                    <span class="tag">REST API</span>
+                    <span class="tag">WebSocket</span>
+                  </div>
+                </div>
+
+                <div class="proj-card anim anim-d1" data-project="1">
+                  <span class="proj-category">Cyber Security / Vulnerability Assessment</span>
+                  <h4 class="proj-title">서울시민청 웹 취약점 진단</h4>
+                  <p class="proj-period">2024.08</p>
+                  <p class="proj-summary">웹 서비스 취약점을 점검하고 조치 권고안을 작성한 보안 진단 프로젝트</p>
+                  <div class="entry-tags">
+                    <span class="tag">Web Security</span>
+                    <span class="tag">Vulnerability Assessment</span>
+                    <span class="tag">Reporting</span>
+                    <span class="tag">OWASP</span>
+                  </div>
+                </div>
+
+                <div class="proj-card anim anim-d2" data-project="2">
+                  <span class="proj-category">Embedded / Software Engineering</span>
+                  <h4 class="proj-title">자동차 전장 제어 시스템 SW 공학 프로젝트</h4>
+                  <p class="proj-period">2024.09 ~ 2024.12</p>
+                  <p class="proj-summary">TDD 기반으로 전장 제어 소프트웨어를 설계·구현한 프로젝트</p>
+                  <div class="entry-tags">
+                    <span class="tag">TDD</span>
+                    <span class="tag">Software Design</span>
+                    <span class="tag">Embedded</span>
+                    <span class="tag">Testing</span>
+                  </div>
+                </div>
+
+                <div class="proj-card anim anim-d3" data-project="3">
+                  <span class="proj-category">Cloud / Web Development</span>
+                  <h4 class="proj-title">음악방송 실시간 투표 시스템 (AWS Serverless)</h4>
+                  <p class="proj-period">2024.10 ~ 2024.12</p>
+                  <p class="proj-summary">AWS 서버리스 아키텍처 기반의 투표 및 결과 집계 시스템 구현</p>
+                  <div class="entry-tags">
+                    <span class="tag">AWS</span>
+                    <span class="tag">Serverless</span>
+                    <span class="tag">API Gateway</span>
+                    <span class="tag">Lambda</span>
+                    <span class="tag">Cognito</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- ── Activities ─────────────────────────────────── -->
+            <div class="tab-panel" data-panel="activities">
+              <div class="panel-header"><h3>Activities</h3></div>
+
+              <div class="entry-card">
+                <div class="entry-header">
+                  <div class="entry-left">
+                    <span class="entry-role">학부연구생</span>
+                    <strong class="entry-org">전북대학교 컴퓨터인공지능학부 정보보호연구실</strong>
+                    <span class="entry-badge">Research</span>
+                  </div>
+                  <span class="entry-period">2023.12 ~ 2025.03</span>
+                </div>
+                <ul class="entry-bullets">
+                  <li>서울시민청 및 교내 시스템을 대상으로 웹 취약점 진단과 모의해킹 프로젝트에 참여</li>
+                  <li>주요 공격 경로와 취약점을 분석하고 대응 방안을 포함한 기술 보고서 작성</li>
+                  <li>보안 세미나에서 최신 침해사례와 보안 동향을 분석·발표하며 실무 감각 강화</li>
+                </ul>
+                <div class="entry-tags">
+                  <span class="tag">Security Research</span>
+                  <span class="tag">Vulnerability Analysis</span>
+                  <span class="tag">Technical Reporting</span>
+                  <span class="tag">Seminar</span>
+                </div>
+              </div>
+
+              <div class="entry-card">
+                <div class="entry-header">
+                  <div class="entry-left">
+                    <span class="entry-role">동아리원 및 멘토</span>
+                    <strong class="entry-org">전북대학교 컴퓨터인공지능학부 알고리즘 동아리 ALPS</strong>
+                    <span class="entry-badge">Club</span>
+                  </div>
+                  <span class="entry-period">2023.03 ~ 2024.12</span>
+                </div>
+                <ul class="entry-bullets">
+                  <li>신입생과 재학생 대상 단계별 알고리즘 학습 체계 운영에 참여</li>
+                  <li>교내 알고리즘 경진대회 운영 및 문제·행사 진행 지원</li>
+                  <li>C언어 스터디 멘토로 기초 문법 설명과 과제 피드백을 수행</li>
+                </ul>
+                <div class="entry-tags">
+                  <span class="tag">Algorithms</span>
+                  <span class="tag">Mentoring</span>
+                  <span class="tag">Problem Solving</span>
+                  <span class="tag">Competition Support</span>
+                </div>
+              </div>
+
+              <div class="entry-card">
+                <div class="entry-header">
+                  <div class="entry-left">
+                    <span class="entry-role">멘토</span>
+                    <strong class="entry-org">전북대학교 컴퓨터인공지능학부 보안동아리 RAMS</strong>
+                    <span class="entry-badge">Club</span>
+                  </div>
+                  <span class="entry-period">2025.03 ~ 2025.12</span>
+                </div>
+                <ul class="entry-bullets">
+                  <li>OWASP Top 10 기반 웹 보안 스터디를 주도하며 핵심 개념과 실습 문제 풀이 진행</li>
+                  <li>동아리원 풀이 리뷰와 취약점 원인 분석, 재현 가능성 검토 및 피드백 제공</li>
+                  <li>학부 웹사이트 취약점을 직접 탐지·재현하고 보고서 형태로 정리해 전달</li>
+                </ul>
+                <div class="entry-tags">
+                  <span class="tag">Web Security</span>
+                  <span class="tag">OWASP</span>
+                  <span class="tag">Mentoring</span>
+                  <span class="tag">Reporting</span>
+                </div>
+              </div>
+
+              <div class="entry-card">
+                <div class="entry-header">
+                  <div class="entry-left">
+                    <span class="entry-role">정책기획국원</span>
+                    <strong class="entry-org">전북대학교 총학생회</strong>
+                    <span class="entry-badge">Student Council</span>
+                  </div>
+                  <span class="entry-period">2022.04 ~ 2022.12</span>
+                </div>
+                <ul class="entry-bullets">
+                  <li>교내 축제 및 행사 프로그램 구성과 운영계획 수립 지원</li>
+                  <li>코로나 시기 교내 행사 운영 기준과 안내 체계를 정리</li>
+                  <li>참가자 피드백을 수집·분석해 차기 행사 운영 개선안 도출</li>
+                </ul>
+                <div class="entry-tags">
+                  <span class="tag">Student Council</span>
+                  <span class="tag">Event Planning</span>
+                  <span class="tag">Policy Support</span>
+                  <span class="tag">Operations</span>
+                </div>
+              </div>
+
+              <div class="entry-card">
+                <div class="entry-header">
+                  <div class="entry-left">
+                    <span class="entry-role">학생복지국장</span>
+                    <strong class="entry-org">전북대학교 컴퓨터인공지능학부 학생회</strong>
+                    <span class="entry-badge">Student Council</span>
+                  </div>
+                  <span class="entry-period">2023.01 ~ 2024.11</span>
+                </div>
+                <ul class="entry-bullets">
+                  <li>학부 노후시설 개선 프로젝트와 신규 시설 기획을 주도하고 예산 확보에 기여</li>
+                  <li>학과·교수·학생 간 협업 체계를 정비하며 학부 운영 소통 구조 개선</li>
+                  <li>교내 SW 경진대회와 학부 행사를 기획·운영하며 실행력과 조율 역량 강화</li>
+                  <li>카카오톡 오픈채팅 상담 채널을 운영해 학사·시설·행사·장학 문의 대응</li>
+                </ul>
+                <div class="entry-tags">
+                  <span class="tag">Student Leadership</span>
+                  <span class="tag">Operations</span>
+                  <span class="tag">Communication</span>
+                  <span class="tag">Project Coordination</span>
+                </div>
+              </div>
+
+              <div class="entry-card">
+                <div class="entry-header">
+                  <div class="entry-left">
+                    <span class="entry-role">AI 활용 학습튜터링 멘토</span>
+                    <strong class="entry-org">전북대학교 교육혁신본부</strong>
+                    <span class="entry-badge">Mentoring</span>
+                  </div>
+                  <span class="entry-period">2025.09 ~ 2025.11</span>
+                </div>
+                <ul class="entry-bullets">
+                  <li>생성형 AI 기반 학습 프로그램을 기획·운영하며 전공 학습 효율 향상 지원</li>
+                  <li>기초 문법과 자료구조, IT 도구 사용법을 중심으로 실습형 커리큘럼 구성</li>
+                  <li>AI 도구를 활용한 학습 방식 정착을 도와 멘티들의 학습 시간 단축과 성과 향상에 기여</li>
+                </ul>
+                <div class="entry-tags">
+                  <span class="tag">AI Tutoring</span>
+                  <span class="tag">Mentoring</span>
+                  <span class="tag">Curriculum Design</span>
+                  <span class="tag">Education</span>
+                </div>
+              </div>
+
+              <div class="entry-card">
+                <div class="entry-header">
+                  <div class="entry-left">
+                    <span class="entry-role">운영팀</span>
+                    <strong class="entry-org">제24회 전주국제영화제</strong>
+                    <span class="entry-badge">International / Culture</span>
+                  </div>
+                  <span class="entry-period">2023.03 ~ 2023.05</span>
+                </div>
+                <ul class="entry-bullets">
+                  <li>게스트센터 운영을 지원하며 감독·배우·기자 등 방문 게스트 접수 및 현장 안내 수행</li>
+                  <li>외신 기자와 해외 게스트를 대상으로 영어 커뮤니케이션 기반 응대 지원</li>
+                  <li>게스트 패스, 출입 절차, 일정 및 지역 편의 정보 안내 등 현장 운영 전반 지원</li>
+                </ul>
+                <div class="entry-tags">
+                  <span class="tag">Event Operations</span>
+                  <span class="tag">Guest Support</span>
+                  <span class="tag">English Communication</span>
+                  <span class="tag">Hospitality</span>
+                </div>
+              </div>
+
+              <div class="entry-card">
+                <div class="entry-header">
+                  <div class="entry-left">
+                    <span class="entry-role">운영팀</span>
+                    <strong class="entry-org">2022 전주가맥축제</strong>
+                    <span class="entry-badge">Culture / Event</span>
+                  </div>
+                  <span class="entry-period">2022.06 ~ 2022.08</span>
+                </div>
+                <ul class="entry-bullets">
+                  <li>행사 홍보용 인스타그램 콘텐츠 기획·업로드 및 안내 정보 공유 수행</li>
+                  <li>부스 운영 보조, 관람객 안내, 현장 문의 응대 등 행사 진행 지원</li>
+                  <li>운영 물품과 동선 정리, 현장 상황 대응을 통해 원활한 행사 운영에 기여</li>
+                </ul>
+                <div class="entry-tags">
+                  <span class="tag">Event Operations</span>
+                  <span class="tag">Social Media</span>
+                  <span class="tag">Customer Support</span>
+                  <span class="tag">On-site Coordination</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- ── Certifications (JS로 렌더링) ───────────────── -->
+            <div class="tab-panel" data-panel="certifications">
+              <div class="panel-header"><h3>Certifications</h3></div>
+              <div id="certs-container"></div>
+            </div>
+
+          </div><!-- /.about-panel -->
+        </div><!-- /.about-grid -->
+      </div><!-- /.container -->
+    </section>
+
+    <!-- ────────────────────── RESUME ──────────────────── -->
+    <section id="resume" class="section resume-section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Resume & Skills</h2>
+          <div class="section-line"></div>
+        </div>
+
+        <div class="resume-grid">
+          <!-- Skills card: JS로 렌더링 + 진입 애니메이션 -->
+          <div class="skills-card" id="skills-section">
+            <h3>Core Skills</h3>
+            <div id="skills-container"></div>
+          </div>
+
+          <div class="resume-viewer-card">
+            <div class="resume-top">
+              <h3>Resume</h3>
+              <a href="assets/pdf/resume.pdf" class="resume-download" target="_blank">다운로드</a>
+            </div>
+            <iframe
+              src="assets/pdf/resume.pdf"
+              class="resume-embed"
+              title="Ivy Jung Resume"
+              loading="lazy"
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ────────────────────── FOOTER ──────────────────── -->
+    <footer id="contact" class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-links">
+          <a href="https://www.linkedin.com/in/ivy-jung" target="_blank" class="footer-icon-link" aria-label="LinkedIn">
+            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+            </svg>
+          </a>
+          <a href="mailto:bkjung9@naver.com" class="footer-icon-link" aria-label="Email">
+            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="4" width="20" height="16" rx="2"/>
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+            </svg>
+          </a>
+        </div>
+        <p class="footer-text">Designed & Built by Bo-kyoung Jung</p>
+      </div>
+    </footer>
+
+    <!-- ────────────────── PROJECT MODAL ───────────────── -->
+    <div id="proj-modal" class="modal-overlay" aria-hidden="true">
+      <div class="modal-box" role="dialog" aria-modal="true">
+        <button class="modal-close" id="modal-close-btn" aria-label="닫기">&times;</button>
+
+        <span class="modal-category" id="modal-category"></span>
+        <h3 class="modal-title" id="modal-title"></h3>
+        <p class="modal-period" id="modal-period"></p>
+
+        <div class="modal-section">
+          <h4>Overview</h4>
+          <p id="modal-overview"></p>
+        </div>
+        <div class="modal-section">
+          <h4>My Role</h4>
+          <p id="modal-role"></p>
+        </div>
+        <div class="modal-section">
+          <h4>Key Contributions</h4>
+          <ul id="modal-contributions"></ul>
+        </div>
+        <div class="modal-section">
+          <h4>Tech Stack</h4>
+          <div class="entry-tags" id="modal-techstack"></div>
+        </div>
+        <div class="modal-section">
+          <h4>Outcome</h4>
+          <ul id="modal-outcome"></ul>
+        </div>
+
+        <!-- Demo Video (videoSrc가 있을 때만 표시) -->
+        <div class="modal-section" id="modal-video-section">
+          <h4>Demo Video</h4>
+          <video class="modal-video" id="modal-video" controls playsinline>
+            <source id="modal-video-src" src="" type="video/mp4" />
+            브라우저가 비디오 재생을 지원하지 않습니다.
+          </video>
+        </div>
+
+        <!-- Report Preview (pdfSrc가 있을 때만 표시) -->
+        <div class="modal-section" id="modal-pdf-section">
+          <h4>Report Preview</h4>
+          <iframe class="modal-pdf" id="modal-pdf" src="" title="Report Preview" loading="lazy"></iframe>
+        </div>
+
+      </div>
+    </div>
+
+  </main>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
