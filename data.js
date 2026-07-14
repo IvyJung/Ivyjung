@@ -22,7 +22,7 @@ var CERTIFICATIONS = [
   { name: 'CompTIA Security+',  date: '2025.07', issuer: 'CompTIA' },
   { name: '정보처리기사',          date: '2025.12', issuer: '한국산업인력공단' },
   { name: '네트워크관리사 2급',     date: '2024.12', issuer: '한국정보통신자격협회' },
-  { name: 'OPIc (영어)',         date: '2025.02', issuer: 'ACTFL' }
+  { name: 'OPIc IH (영어)',         date: '2025.02', issuer: 'ACTFL' }
 ];
 
 /* ── Core Skills ────────────────────────────────────────────
